@@ -35,7 +35,7 @@ Codex Insight 把**账户额度**和**每条对话的上下文占用**放在同�
 
 ## 翻译、致谢与联系
 
-我只维护中文版，因为我是懒狗，而且我的能力不足。**欢迎随意翻译本项目的说明和界面文字，也欢迎分享译文。**
+我只可能维护中文版，因为我是懒狗，而且我的能力不足。**欢迎随意翻译本项目的说明和界面文字，也欢迎分享译文——虽然我不会看也看不懂。**
 
 做这个工具时，我参考了 [harveyxiacn 的 Codex Usage Monitor](https://github.com/harveyxiacn/codex-usage-monitor) 和 [Kevin Ke 的 Codex Monitor](https://github.com/KevinKE93/Codex-Monitor)。感谢两位作者给我的启发。这个小窗口可以独立运行，不需要安装那两个项目。
 
